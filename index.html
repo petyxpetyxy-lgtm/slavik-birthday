@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05060b">
+  <title>Славик — с днём рождения</title>
+  <meta name="description" content="08.12 — персональное поздравление для Славика. С днём рождения, братик.">
+  <meta property="og:title" content="Славик — с днём рождения">
+  <meta property="og:description" content="08.12 — персональное поздравление. Потяни ползунок.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230a1020'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='700' fill='%23eef3fb' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <div class="page">
+    <main class="card" id="card">
+      <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+
+      <svg class="curves" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M 1180 -140 C 640 190 610 590 1120 1080" />
+        <path d="M 1270 -140 C 730 230 700 640 1210 1080" />
+      </svg>
+
+      <header class="bar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-text">slavik<small>private celebration</small></span>
+        </div>
+
+        <div class="bar-meta">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>08 · 12 · 2026</span>
+          <span class="bar-divider" aria-hidden="true"></span>
+          <span class="bar-city">moscow · ru</span>
+        </div>
+
+        <button class="sound" id="soundBtn" type="button" aria-pressed="false">
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span id="soundLabel">звук выкл</span>
+        </button>
+      </header>
+
+      <section class="content">
+        <div class="intro">
+          <p class="badge reveal"><span class="badge-dot" aria-hidden="true"></span>08 декабря · private celebration</p>
+
+          <h1 class="reveal">с днём<br>рождения,<br><em>славик</em></h1>
+
+          <p class="lead reveal">братик, этот вечер — твой.<br>всё самое лучшее уже в пути.</p>
+        </div>
+
+        <div class="visual reveal">
+          <div class="slider" id="slider" role="slider" tabindex="0"
+               aria-label="Раздвинуть фото и открыть поздравление"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="фото закрыто">
+            <span class="slider-label" id="sliderLabel">потяни вверх</span>
+            <div class="slider-rail" id="sliderRail">
+              <div class="slider-fill" id="sliderFill"></div>
+              <div class="slider-thumb" id="sliderThumb"><span></span></div>
+            </div>
+            <span class="slider-pct" id="sliderPct">00</span>
+          </div>
+
+          <div class="photo-stage" id="photoStage">
+            <div class="photo-under">
+              <img src="assets/portrait-alt.webp" alt="Славик в красном капюшоне" draggable="false">
+              <div class="photo-scrim" aria-hidden="true"></div>
+              <span class="photo-tag photo-tag-alt" id="tagAlt">02 — red room</span>
+            </div>
+
+            <div class="photo-half half-l" id="halfL">
+              <img src="assets/portrait.webp" alt="Славик в снегу" draggable="false">
+            </div>
+            <div class="photo-half half-r" id="halfR">
+              <img src="assets/portrait.webp" alt="" draggable="false" aria-hidden="true">
+            </div>
+
+            <div class="photo-seam" id="seam" aria-hidden="true"></div>
+            <span class="photo-tag photo-tag-top" id="tagSnow">01 — snow</span>
+
+            <aside class="pull-window" id="pullWindow" aria-hidden="true">
+              <span class="pw-kicker">для петуха</span>
+              <strong class="pw-name">@vabuc</strong>
+              <span class="pw-note">с любовью, братик <i>↗</i></span>
+            </aside>
+          </div>
+        </div>
+
+        <div class="details">
+          <article class="message reveal">
+            <p class="msg-kicker">личное сообщение · только для тебя</p>
+            <p class="msg-body">
+              с днём рождения, братик. всего самого лучшего:
+              <mark>много денег</mark>, <mark>дохуя звёзд</mark> и <mark>дохуя грам</mark>.
+              баб не надо — если есть <mark>Эля</mark>. крч, всего самого лучшего
+              и <mark>быстрой сдачи прав</mark>.
+            </p>
+            <p class="msg-body msg-last">спасибо тебе огромное за всё. ты просто красавчик.</p>
+          </article>
+
+          <div class="cta-row reveal">
+            <button class="btn" id="goBtn" type="button">погнали <span aria-hidden="true">↗</span></button>
+            <p class="hint">потяни ползунок — фото раздвоится<br>и улетит. верни обратно — вернётся.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="card-foot">
+        <span>© 2026 · slavik private celebration</span>
+        <span class="foot-song"><i aria-hidden="true">♫</i> нежная — цинк уродов</span>
+        <span class="foot-date">08.12.2026</span>
+      </footer>
+    </main>
+  </div>
+
+  <audio id="song" src="assets/song.mp3" loop preload="auto"></audio>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
