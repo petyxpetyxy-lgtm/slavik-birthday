@@ -18,7 +18,6 @@
   const sliderLabel = $('sliderLabel');
   const halfL = $('halfL');
   const halfR = $('halfR');
-  const seam = $('seam');
   const tagSnow = $('tagSnow');
   const tagAlt = $('tagAlt');
   const pullWindow = $('pullWindow');
@@ -113,11 +112,6 @@
 
     const underScale = 1.12 - 0.12 * easeInOut(clamp(p * 1.15, 0, 1));
     underImg.style.transform = `scale(${underScale})`;
-
-    const seamIn = smooth(0.015, 0.08, p);
-    const seamOut = 1 - smooth(0.68, 0.95, p);
-    seam.style.opacity = String(seamIn * seamOut * 0.95);
-    seam.style.transform = `scaleY(${seamIn})`;
 
     tagSnow.style.opacity = String(1 - smooth(0.06, 0.28, p));
     tagAlt.style.opacity = String(smooth(0.4, 0.72, p));

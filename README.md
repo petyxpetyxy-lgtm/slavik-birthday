@@ -35,7 +35,7 @@ styles.css        визуальная система, адаптив, аним�
 app.js            ползунок, обратимая хореография, звук, звёзды
 assets/
   portrait.webp       фото 01 — снег
-  portrait-alt.webp   фото 02 — red room
+  portrait-alt.webp   фото 02 — violet room
   song.mp3            саундтрек
 ```
 
